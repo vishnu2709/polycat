@@ -1,0 +1,7 @@
+/Users/vishnura/Documents/polycat/TreeNSearch/build/CMakeFiles/TreeNSearch.dir
+/Users/vishnura/Documents/polycat/TreeNSearch/build/CMakeFiles/edit_cache.dir
+/Users/vishnura/Documents/polycat/TreeNSearch/build/CMakeFiles/rebuild_cache.dir
+/Users/vishnura/Documents/polycat/TreeNSearch/build/CMakeFiles/list_install_components.dir
+/Users/vishnura/Documents/polycat/TreeNSearch/build/CMakeFiles/install.dir
+/Users/vishnura/Documents/polycat/TreeNSearch/build/CMakeFiles/install/local.dir
+/Users/vishnura/Documents/polycat/TreeNSearch/build/CMakeFiles/install/strip.dir
