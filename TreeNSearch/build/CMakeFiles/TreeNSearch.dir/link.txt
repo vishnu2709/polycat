@@ -1,2 +1,0 @@
-/opt/anaconda3/bin/ar qc libTreeNSearch.a CMakeFiles/TreeNSearch.dir/source/TreeNSearch.cpp.o
-/opt/anaconda3/bin/ranlib libTreeNSearch.a
